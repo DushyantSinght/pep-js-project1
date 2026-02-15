@@ -144,9 +144,3 @@ This assignment demonstrates:
 - Console methods (console.table, console.log)
 - Error handling and validation
 - Code organization and modularity
-
----
-
-**Author**: MERN Stack Student  
-**Date**: February 2026  
-**Assignment**: JavaScript Foundations - Task Manager
